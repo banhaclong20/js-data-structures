@@ -1,0 +1,35 @@
+body {
+  --gap: 16px;
+  --num-cols: 4;
+  --row-height: 300px;
+
+  box-sizing: border-box;
+  background-color: #fff;
+}
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--num-cols), 1fr);
+  gap: var(--gap);
+  padding: var(--gap);
+}
+
+.image-grid > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media screen and (max-width: 1200px) {
+  .image-grid {
+    --num-cols: 2;
+    --row-height: 250px;
+  }
+}
+
+@media screen and (max-width: 680px) {
+  .image-grid {
+    --num-cols: 1;
+    --row-height: 250px;
+  }
+}

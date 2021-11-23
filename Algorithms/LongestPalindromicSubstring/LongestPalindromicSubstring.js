@@ -1,0 +1,45 @@
+// 5. Longest Palindromic Substring 
+// Given a string s, return the longest palindromic substring in s.
+
+// Example 1:
+// Input: s = "babad"
+// Output: "bab"
+// Note: "aba" is also a valid answer.
+
+// Example 2:
+// Input: s = "cbbd"
+// Output: "bb"
+
+// Example 3:
+// Input: s = "a"
+// Output: "a"
+
+// Example 4:
+// Input: s = "ac"
+// Output: "a"
+
+// O(n square) : T
+// O(n) : S
+const longestPalindrome = s => {
+  let maxPal = '';
+
+  const bubble = (left, right) => {
+    while(left >= 0 && s[left] === s[right]) {
+        left--;
+        right++;
+    }
+    left++;
+    right--;
+    
+    if(maxPal.length < right - left + 1) {
+        maxPal = s.slice(left, right + 1)
+    }
+}
+
+  for(let i = 0; i < s.length; i++) {
+      bubble(i, i); // odd palindrome
+      bubble(i, i + 1); // even palindrome
+  }
+  
+  return maxPal;
+}

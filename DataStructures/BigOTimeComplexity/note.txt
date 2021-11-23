@@ -1,0 +1,6 @@
+1. Term for Big O Notation / Time Complexity
+  - O(1) => Constant Time
+  - O(n) => Linear Time
+  - O(n^2) => Quadratic time 
+
+  

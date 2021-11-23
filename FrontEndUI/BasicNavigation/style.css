@@ -1,0 +1,38 @@
+body {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Lato', Arial, Helvetica, sans-serif;
+}
+
+.header {
+  box-shadow: 1px 1px 6px #ddd;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.header .logo {
+  font-size: 1.8rem;
+}
+
+.header > nav > ul {
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+}
+
+.header > nav > ul > li {
+  margin: auto 1rem;
+  cursor: pointer;
+}
+
+.header > nav > ul > li > a {
+  color: rgb(36, 36, 36);
+}
+
+.header > nav > ul > li > a:hover {
+  color: rgb(53, 187, 20);
+  transition: 0.7s ease-in-out;
+}
